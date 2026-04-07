@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="/favicon-32x32.png" />
+		<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+
+		<!-- Apple Touch Icon (iOS) -->
+		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+		<!-- Android / PWA -->
+		<link rel="manifest" href="/site.webmanifest" />
+
+		<!-- Theme color -->
+		<meta name="theme-color" content="#ffffff" />
+
+		<link
+			rel="preload"
+			as="image"
+			href="%sveltekit.assets%/images/glassmorphism.png"
+			fetchpriority="high"
+		/>
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Wenoxo Technologies builds dynamic, high-performing websites and mobile applications. Specializing in web development, mobile apps, e-commerce, IT staffing, and digital marketing." />
+		<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "Organization",
+			"name": "Wenoxo Technologies",
+			"url": "https://www.wenoxo.in",
+			"logo": "https://www.wenoxo.in/logo.webp",
+			"description": "Wenoxo Technologies builds dynamic, high-performing websites and mobile applications specializing in web development, mobile apps, e-commerce, IT staffing, and digital marketing.",
+			"email": "info@wenoxo.in",
+			"telephone": "+916380058663",
+			"address": [
+				{
+					"@type": "PostalAddress",
+					"streetAddress": "No.398A, 2nd Floor, MS Rd, Kattayanvilai",
+					"addressLocality": "Nagercoil",
+					"addressRegion": "Tamil Nadu",
+					"postalCode": "629003",
+					"addressCountry": "IN"
+				}
+			],
+			"sameAs": [
+				"https://www.linkedin.com/company/wenoxo-technologies/",
+				"https://www.instagram.com/wenoxo_technologies/",
+				"https://www.facebook.com/WenoxoTechnologies"
+			],
+			"serviceType": ["Web Development", "Mobile App Development", "E-Commerce", "IT Staffing", "Digital Marketing"]
+		}
+		</script>
+		<link rel="preload" href="/pictures/d1.png" as="image" />
+		<link rel="preload" href="/pictures/d2.png" as="image" />
+		<link rel="preload" href="/pictures/d3.png" as="image" />
+		<link rel="preload" href="/pictures/p-4.jpg" as="image" />
+		<link rel="preload" href="/pictures/p-6.jpg" as="image" />
+
+		%sveltekit.head%
+		<!-- Google tag (gtag.js) -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-MK3G71C2ND"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag() {
+				dataLayer.push(arguments);
+			}
+			gtag('js', new Date());
+
+			gtag('config', 'G-MK3G71C2ND');
+		</script>
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>
